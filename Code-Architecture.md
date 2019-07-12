@@ -21,4 +21,4 @@ Generates lighthouse measurements based on locations of all robots in simulation
 * **MeasurementObjects**  
 Object of lighthouse measurement
 
-![](https://github.com/PisterLab/coop-lighthouse-sim/blob/master/documentation/estimator.pdf)
+![asdf](https://github.com/PisterLab/coop-lighthouse-sim/blob/master/documentation/estimator.pdf)
