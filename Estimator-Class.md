@@ -1,4 +1,6 @@
 # 6Dof Estimator
+## Inputs
+* IMU measurements
 
 ## Estimator Psuedocode
 
