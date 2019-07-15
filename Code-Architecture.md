@@ -1,3 +1,5 @@
+# High Level Structure
+
 # List of Classes
 * **Vehicle Class**   
 Handles update of ground truth dynamics of quadcopter. Contains Motor objects.   
