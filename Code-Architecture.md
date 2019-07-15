@@ -23,6 +23,9 @@ Generates lighthouse measurements based on locations of all robots in simulation
 * **MeasurementObjects**  
 Object of lighthouse measurement
 
+* **State**  
+This object represents the current state of the robot. It contains the states and has accessors that return current state in vector form. It has a setter that parses a state vector and internalizes it. This class is meant to make the vectorizing and devectorizing of the state encapsulated. 
+
 * **Position Controller**  
 Inputs are desired position and current position and velocity. Outputs are desired acceleration vector, not including gravity. This output must be modified by the gravity vector before it can be used by the Attitude Controller class. 
 
