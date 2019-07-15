@@ -23,4 +23,14 @@ Generates lighthouse measurements based on locations of all robots in simulation
 * **MeasurementObjects**  
 Object of lighthouse measurement
 
+* **Position Controller**  
+Inputs are desired position and current position and velocity. Outputs are desired acceleration vector, not including gravity. This output must be modified by the gravity vector before it can be used by the Attitude Controller class. 
+
+* **Attitude Controller**  
+Takes desired thrust vector from position controller and outputs angular acceleration to match that thrust.
+
+* **Mixer**  
+Maps desired angular acceleration from attitude controller to motor force outputs 
+
+
 [[https://github.com/PisterLab/coop-lighthouse-sim/blob/master/documentation/estimator.png]]
