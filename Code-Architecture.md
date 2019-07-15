@@ -29,8 +29,11 @@ This object represents the current state of the robot. It contains the states an
 * **Position Controller**  
 Inputs are desired position and current position and velocity. Outputs are desired acceleration vector, not including gravity. This output must be modified by the gravity vector before it can be used by the Attitude Controller class. 
 
-* **Attitude Controller**  
+* **QuadcopterAttitudeControllerNested**  
 Takes desired thrust vector from position controller and outputs angular acceleration to match that thrust.
+
+* **QeadcopterAttitudecontrollerSpin** 
+This controller controls attitude directly based on desired angular velocities rather than desired  thrust vectors. It assumes hovering is desired. It outputs desired angular accelerations for the Mixer class
 
 * **Mixer**  
 Maps desired angular acceleration from attitude controller to motor force outputs 
