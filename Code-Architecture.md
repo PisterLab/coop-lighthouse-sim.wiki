@@ -1,5 +1,5 @@
 # High Level Structure
-
+[[https://github.com/PisterLab/coop-lighthouse-sim/blob/master/documentation/high_level_block.png]]
 # List of Classes
 * **Vehicle Class**   
 Handles update of ground truth dynamics of quadcopter. Contains Motor objects.   
