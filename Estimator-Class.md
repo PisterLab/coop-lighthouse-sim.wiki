@@ -15,3 +15,4 @@ Kalman predict
     4. rotate body position change by attitude (body->earth)
     5. update body velocity with coriolis effect (-omega x v)
     6. update attitude from gyro measurements
+Kalman Update
